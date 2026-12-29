@@ -1,6 +1,6 @@
 baseurl = "/"
 languageCode = "ru-ru"
-languageLang = "ru"
+defaultContentLanguage = "ru"
 title = "Aerokube Moon | Selenium решение для Kubernetes или Openshift"
 
 enableRobotsTXT = true

@@ -423,6 +423,45 @@ nav li {
     }
 }
 
+.cookie-banner {
+    position: fixed;
+    z-index: 1050;
+    right: 16px;
+    bottom: 16px;
+    left: 16px;
+    max-width: 42rem;
+    max-height: calc(100vh - 32px);
+    margin: auto;
+    padding: 20px;
+    overflow: auto;
+    background: white;
+    border: 1px solid rgba(33, 57, 118, 0.2);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(21, 37, 76, 0.2);
+    font-size: 0.9rem;
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    a {
+        color: #1754ED;
+    }
+
+    &__actions {
+        text-align: right;
+    }
+
+    .button {
+        padding: 8px 12px;
+        font-size: inherit;
+    }
+    :focus-visible {
+        outline: 2px solid #1754ED;
+        outline-offset: 3px;
+    }
+}
+
 .browsers {
     list-style-type: none;
     letter-spacing: 83px;

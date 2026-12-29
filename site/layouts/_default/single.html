@@ -1,7 +1,10 @@
-{{ define "main" }} {{ $section := .Site.GetPage "section" .Section }}
-<article class="container">
+{{ define "main" }}
+<main class="container py-4">
   <div class="row">
-    <main class="col-12">{{- .Content -}}</main>
+    <article class="col-12 col-lg-10 mx-auto">
+      <h1>{{ .Title }}</h1>
+      {{ .Content }}
+    </article>
   </div>
-</article>
+</main>
 {{ end }}
